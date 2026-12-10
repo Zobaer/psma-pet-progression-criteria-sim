@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "PSMA-PET progression criteria: a lesion-level simulation of PCWG4, RECIP 1.0 and PPP"
+authors:
+  - family-names: Islam
+    given-names: Md Zobaer
+    affiliation: "Department of Radiology, UT Southwestern Medical Center"
+license: MIT
+repository-code: "https://github.com/Zobaer/psma-pet-progression-criteria-sim"
+date-released: 2026-12-05
+version: 1.0.0
+keywords: [PSMA-PET, PCWG4, RECIP 1.0, PPP, 177Lu-PSMA, simulation, mCRPC]

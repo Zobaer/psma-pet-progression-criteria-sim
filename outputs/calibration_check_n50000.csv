@@ -1,0 +1,27 @@
+quantity,target,achieved,source
+"Baseline PSA, median (ng/mL)",139.0,132.32,Gafita 2022
+"Baseline PSA, Q1",37.0,38.51,Gafita 2022
+"Baseline PSA, Q3",427.0,432.94,Gafita 2022
+"Baseline PSMA-TV, median (mL)",708.0,735.21,Djaileb 2026
+"Baseline PSMA-TV, Q1",242.0,237.63,Djaileb 2026
+"Baseline PSMA-TV, Q3",1946.0,1868.93,Djaileb 2026
+"PSMA-TV change, Q1 (%)",-39.8,-38.08,Gafita 2022
+"PSMA-TV change, median (%)",-2.2,-3.43,Gafita 2022
+"PSMA-TV change, Q3 (%)",46.2,49.31,Gafita 2022
+PSMA-TV decrease >=30% (%),41.9,31.2,"Gafita 2022 (not matched, see Supplementary Table I)"
+PSMA-TV stable (%),21.8,32.0,"Gafita 2022 (not matched, see Supplementary Table I)"
+PSMA-TV increase >=20% (%),36.3,36.8,Gafita 2022
+New lesions | decrease >=30% (%),31.0,28.7,Gafita 2022
+New lesions | stable (%),59.0,61.0,Gafita 2022
+New lesions | increase >=20% (%),89.0,84.7,Gafita 2022
+Any new lesion (%),58.0,59.6,Gafita 2022; Djaileb 2026
+New lesions 1 | any (%),8.9,7.9,Telli 2026
+New lesions 2-3 | any (%),20.0,22.6,Telli 2026
+New lesions 4-5 | any (%),17.8,15.5,Telli 2026
+New lesions >=6 | any (%),53.3,54.1,Telli 2026
+"New visceral lesion, all patients (%)",7.0,7.0,Yadav 2026
+Osseous share of new lesions (%),64.0,67.1,Yadav 2026
+PSA decline >=50% (%),38.7,38.3,Gafita 2022
+PSA rise >=25% (%),32.3,32.6,Gafita 2022
+Spearman PSA vs PSMA-TV change,0.6,0.6,assumption (Murthy 2023: 0.77)
+"Baseline lesions, median",,18.0,assumption

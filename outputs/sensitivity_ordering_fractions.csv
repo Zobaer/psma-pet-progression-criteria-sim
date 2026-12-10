@@ -1,0 +1,7 @@
+metric,fraction_of_sets
+recip_lowest_conf0,0.694
+ppp_highest_conf0,1.0
+order_recip_pcwg4_ppp_conf0,0.694
+recip_lowest_conf100,1.0
+ppp_highest_conf100,0.999
+order_recip_pcwg4_ppp_conf100,0.999

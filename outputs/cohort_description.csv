@@ -1,0 +1,16 @@
+,value
+"Baseline PSA, ng/mL, median (IQR)",130.6 (41.1-443.7)
+"Baseline PSMA-TV, mL, median (IQR)",789.5 (283.3-1978.9)
+"Baseline lesions, median (IQR)",18.0 (11.0-30.0)
+"Spearman rho, log PSA vs log PSMA-TV at baseline",0.36
+"PSMA-TV change, median (IQR)",-4.8 (-38.9-48.6) %
+PSMA-TV decrease >=30%,32.8%
+PSMA-TV increase >=20%,37.1%
+>=1 new lesion,58.9%
+>=2 new lesions,54.9%
+2-5 new lesions without new visceral lesion (PCWG4 confirmation band),19.1%
+>=6 new lesions,33.6%
+>=1 new non-pulmonary visceral lesion,7.1%
+New lesions that were osseous,67.0%
+PSA decline >=50%,40.6%
+PSA rise >=25% and >=2 ng/mL,29.7%

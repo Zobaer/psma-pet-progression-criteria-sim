@@ -1,0 +1,16 @@
+column,description
+patient_id,Synthetic patient identifier
+psa_bl / psa_fu,PSA at baseline and follow-up (ng/mL)
+psa_change,Fractional PSA change from baseline
+tv_bl_ml / tv_fu_ml,Total PSMA-positive tumor volume at baseline and follow-up (mL)
+tv_change,Fractional change in total PSMA-TV (new lesions included)
+existing_response_R,Patient-level response factor of pre-existing lesions
+tv_fu_existing_ml / tv_fu_new_ml,Follow-up volume of surviving baseline lesions and of new lesions (mL)
+n_bl_*,Number of baseline lesions in total and by compartment (bone; pelvic_ln; distant_ln; visceral = non-pulmonary visceral; lung)
+n_disappeared,Baseline lesions below the 0.5 mL detection threshold at follow-up
+max_existing_lesion_growth,Largest fractional volume increase of any surviving baseline lesion (PPP criterion C surrogate)
+n_new_*,Number of new lesions in total and by compartment; n_new_distant excludes pelvic nodes (PPP); n_new_local = pelvic nodes
+PD_<criterion>_conf0/50/100,Progressive disease (1) or not (0) with 0%; 50% or 100% of confirmation-dependent findings confirmed
+psa_consistent_progression,PSA rise of at least 25% and at least 2 ng/mL
+pcwg4_immediate / pcwg4_confirm_band,PCWG4 PD without confirmation (visceral or >=6 new lesions) / 2-5 new lesions needing confirmation
+ppp_A / ppp_B / ppp_C_pending,PPP criterion A met / criterion B met / criterion C met and awaiting confirmation

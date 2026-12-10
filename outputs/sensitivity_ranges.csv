@@ -1,0 +1,18 @@
+parameter,low,high,label,range_source
+tv0_median,357.0,731.0,Baseline PSMA-TV median (mL),Telli 2026 to Hartrampf 2024
+psa0_median,42.0,485.0,Baseline PSA median (ng/mL),Bailly 2026 to Telli 2026
+rho_psa_tv,0.3,0.8,Baseline PSA-PSMA-TV correlation,assumption
+n0_at_median_tv,10.0,30.0,Baseline lesions at median PSMA-TV,assumption
+lnR_mean,-0.333,0.16699999999999998,Mean log response of existing disease,calibrated +/-0.25
+lnR_sd,0.44925,0.74875,SD of log response,calibrated +/-25%
+lesion_sd,0.3,0.8,Lesion-level response heterogeneity,assumption
+nl_a,0.15800000000000003,1.158,New-lesion logit intercept,calibrated +/-0.5
+nl_b,0.9735,2.9205,New-lesion logit slope on response,calibrated +/-50%
+nlc_mu,1.3370000000000002,2.137,New-lesion count location,fitted +/-0.4
+nlc_sd,0.9225,1.5375,New-lesion count spread,fitted +/-25%
+nl_vol_median,1.0,5.0,New-lesion volume median (mL),assumption
+p_new_visceral,0.05,0.25,P(new visceral lesion | new lesions),Yadav 2026 +/-
+pelvic_share,0.05,0.25,Pelvic-node share of new lesions,assumption
+psa_alpha,-0.588,0.01200000000000001,PSA change intercept,calibrated +/-0.3
+psa_beta,0.578,1.734,PSA change slope on PSMA-TV change,calibrated +/-50%
+psa_sd,0.72975,1.21625,PSA change noise SD,calibrated +/-25%
