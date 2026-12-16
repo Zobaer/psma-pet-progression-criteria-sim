@@ -46,6 +46,8 @@ rows = [
     ("PSA rise >=25% (%)", 32.3, pct(df.psa_change >= 0.25), "Gafita 2022"),
     ("Spearman PSA vs PSMA-TV change", 0.6, stats.spearmanr(df.psa_change, d)[0], "assumption (Murthy 2023: 0.77)"),
     ("Baseline lesions, median", None, np.median(df.n_bl_total), "assumption"),
+    ("Spearman baseline PSA vs PSMA-TV (after truncation)", None, stats.spearmanr(df.psa_bl, df.tv_bl_ml)[0],
+     "assumption (0.55 in log space before truncation)"),
 ]
 out = pd.DataFrame(rows, columns=["quantity", "target", "achieved", "source"])
 out["achieved"] = out["achieved"].astype(float).round(2)

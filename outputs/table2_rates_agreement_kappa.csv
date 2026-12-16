@@ -1,0 +1,13 @@
+section,measure,0% confirmed,50% confirmed,100% confirmed
+Progression rate (%),PCWG4,36.2 (24.4-50.3),45.3 (33.8-59.6),55.3 (41.8-69.6)
+Progression rate (%),RECIP 1.0,32.0 (18.9-47.5),32.0 (18.9-47.5),32.0 (18.9-47.5)
+Progression rate (%),PPP,54.0 (41.4-69.2),56.9 (44.4-72.4),60.1 (47.6-75.5)
+Pairwise agreement (%),PCWG4 vs RECIP 1.0,72.8 (66.2-80.8),72.5 (65.0-80.9),73.7 (62.3-82.4)
+Pairwise agreement (%),PCWG4 vs PPP,81.6 (71.0-87.7),86.6 (79.2-90.5),91.2 (84.7-94.8)
+Pairwise agreement (%),RECIP 1.0 vs PPP,74.0 (63.8-83.3),71.3 (60.5-79.8),68.1 (57.8-77.2)
+Cohen's kappa,PCWG4 vs RECIP 1.0,0.40 (0.28-0.54),0.43 (0.30-0.59),0.49 (0.31-0.65)
+Cohen's kappa,PCWG4 vs RECIP 1.0: agreement category,fair,moderate,moderate
+Cohen's kappa,PCWG4 vs PPP,0.64 (0.46-0.75),0.74 (0.59-0.81),0.82 (0.68-0.89)
+Cohen's kappa,PCWG4 vs PPP: agreement category,substantial,substantial,almost perfect
+Cohen's kappa,RECIP 1.0 vs PPP,0.49 (0.33-0.66),0.45 (0.29-0.60),0.41 (0.26-0.55)
+Cohen's kappa,RECIP 1.0 vs PPP: agreement category,moderate,moderate,moderate

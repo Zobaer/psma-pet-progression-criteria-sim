@@ -1,8 +1,10 @@
 """Probabilistic sensitivity analysis.
 
-1,000 parameter sets are drawn uniformly from the ranges in RANGES; each set
-simulates a 1,000-patient cohort (new seed per set) and is classified with no
-confirmation and with all confirmation-dependent cases confirmed.
+1,000 parameter sets (iterations) are drawn uniformly from the ranges in RANGES; each
+set simulates a 1,000-patient cohort (new seed per set) and is classified with 0%, 50%
+and 100% of confirmation-dependent findings confirmed. Progression rates, percent
+agreement and Cohen's kappa are recorded for every set; their 2.5th and 97.5th
+percentiles are the 95% uncertainty intervals (UI) of Table II and Figure 4.
 
 Usage:  python scripts/run_sensitivity.py
 """
@@ -66,7 +68,7 @@ def to_params(v: dict) -> dict:
 def run_once(params, n, seed):
     df = simulate_cohort(n, params, seed=seed)
     out = {}
-    for tag, f in (("conf0", 0.0), ("conf100", 1.0)):
+    for tag, f in (("conf0", 0.0), ("conf50", 0.5), ("conf100", 1.0)):
         s = summarize(classify(df, confirm_rate=f, params=params, seed=seed + 7))
         r = [s["rate_PCWG4"], s["rate_RECIP"], s["rate_PPP"]]
         s["recip_lowest"] = float(r[1] < min(r[0], r[2]))
@@ -101,5 +103,7 @@ if __name__ == "__main__":
     pd.DataFrame([{"parameter": k, "low": v[0], "high": v[1], "label": v[2], "range_source": v[3]}
                   for k, v in RANGES.items()]).to_csv(os.path.join(OUT, "sensitivity_ranges.csv"), index=False)
     pd.set_option("display.width", 200)
-    keep = [m for m in summ.index if any(t in m for t in ("rate_", "agree_", "lowest", "highest", "order"))]
-    print((summ.loc[keep] * 100).round(1).to_string())
+    pct = [m for m in summ.index if not m.startswith("kappa_")]
+    print((summ.loc[pct] * 100).round(1).to_string())
+    print(summ.loc[[m for m in summ.index if m.startswith("kappa_")]].round(2).to_string())
+    print(pd.read_csv(os.path.join(OUT, "sensitivity_ordering_fractions.csv")).to_string(index=False))

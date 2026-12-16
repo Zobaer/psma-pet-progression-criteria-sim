@@ -25,3 +25,4 @@ PSA decline >=50% (%),38.7,38.3,Gafita 2022
 PSA rise >=25% (%),32.3,32.6,Gafita 2022
 Spearman PSA vs PSMA-TV change,0.6,0.6,assumption (Murthy 2023: 0.77)
 "Baseline lesions, median",,18.0,assumption
+Spearman baseline PSA vs PSMA-TV (after truncation),,0.38,assumption (0.55 in log space before truncation)
