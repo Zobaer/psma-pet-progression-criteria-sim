@@ -1,0 +1,25 @@
+PD_by,not_PD_by,rule,label,n
+PCWG4,RECIP 1.0,tv_decrease,RECIP 1.0: net PSMA-TV decrease,118
+PCWG4,RECIP 1.0,tv_rise_lt20,RECIP 1.0: PSMA-TV rise below 20%,39
+PCWG4,RECIP 1.0,no_new_lesion,RECIP 1.0: no new lesion,0
+PCWG4,RECIP 1.0,other,RECIP 1.0: other,0
+RECIP 1.0,PCWG4,pcwg4_band,PCWG4: 2-5 new lesions awaiting confirmation,100
+RECIP 1.0,PCWG4,single_new,PCWG4: only one new non-visceral lesion,15
+RECIP 1.0,PCWG4,no_new_lesion,PCWG4: no new lesion,0
+RECIP 1.0,PCWG4,other,PCWG4: other,0
+PPP,PCWG4,pcwg4_band,PCWG4: 2-5 new lesions awaiting confirmation,174
+PPP,PCWG4,single_new,PCWG4: only one new non-visceral lesion,7
+PPP,PCWG4,no_new_lesion,PCWG4: no new lesion,0
+PPP,PCWG4,other,PCWG4: other,0
+PCWG4,PPP,one_distant_no_psa,PPP: one new distant lesion without PSA progression,3
+PCWG4,PPP,local_only,PPP: new lesions only in pelvic nodes,0
+PCWG4,PPP,no_new_lesion,PPP: no new lesion,0
+PCWG4,PPP,other,PPP: other,0
+PPP,RECIP 1.0,tv_decrease,RECIP 1.0: net PSMA-TV decrease,186
+PPP,RECIP 1.0,tv_rise_lt20,RECIP 1.0: PSMA-TV rise below 20%,54
+PPP,RECIP 1.0,no_new_lesion,RECIP 1.0: no new lesion,0
+PPP,RECIP 1.0,other,RECIP 1.0: other,0
+RECIP 1.0,PPP,one_distant_no_psa,PPP: one new distant lesion without PSA progression,16
+RECIP 1.0,PPP,local_only,PPP: new lesions only in pelvic nodes,4
+RECIP 1.0,PPP,no_new_lesion,PPP: no new lesion,0
+RECIP 1.0,PPP,other,PPP: other,0

@@ -17,7 +17,7 @@ Murthy et al., Eur J Hybrid Imaging 2023.
 |---|---|---|---|---|
 | Baseline PSA | Underlying log-normal: median 236.2, Q1 59.8, Q3 932.3 ng/mL; truncated to 0.5-5,000 | Fitted so the truncated draws match Gafita 2022 | 139 (37-427) ng/mL; achieved 132 (39-433) | Median 42-485 ng/mL (Bailly 2026 to Telli 2026) |
 | Baseline PSMA-TV | Underlying log-normal: median 1,653.2, Q1 411.7, Q3 6,638.5 mL; truncated to 5-5,000 | Fitted so the truncated draws match Djaileb 2026 | 708 (242-1,946) mL; achieved 735 (238-1,869) | Median 357-731 mL (Telli 2026 to Hartrampf 2024) |
-| PSA-TV correlation (log scale) | 0.55 | Assumption | Not a target | 0.3-0.8 |
+| PSA-TV correlation (log scale) | 0.55 before truncation | Assumption | Not a target; Spearman after truncation 0.36 in the 1,000-patient base case (0.38, n = 50,000) | 0.3-0.8 |
 | Baseline lesion count | 18 at median PSMA-TV; log-log slope 0.45; SD 0.42; 1-80 | Assumption | Median 18 | 10-30 at median PSMA-TV |
 | Compartment involvement | Bone 0.92, pelvic nodes 0.50, distant nodes 0.45, non-pulmonary viscera 0.15, lung 0.09 | Metastatic sites in Gafita 2022 and Bailly 2026 | Not a target | Not varied |
 | Lesion allocation weights | Bone 6, pelvic nodes 1.5, distant nodes 1.5, viscera 0.6, lung 0.4 | Assumption (bone-predominant disease) | Not a target | Not varied |

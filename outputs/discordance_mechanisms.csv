@@ -7,9 +7,16 @@ RECIP+ PPP-: only local (pelvic) new lesions,4.0
 "RECIP+ PPP-: one new distant lesion, no PSA progression",16.0
 PPP+ PCWG4-: total,181.0
 PPP+ PCWG4-: in PCWG4 confirmation band,174.0
+PPP+ PCWG4-: single new non-visceral lesion,7.0
 PCWG4+ PPP-: total,3.0
+"PCWG4+ PPP-: one new distant lesion, no PSA progression",3.0
 PCWG4+ RECIP-: total,157.0
+PCWG4+ RECIP-: PSMA-TV increase <20%,157.0
 PCWG4+ RECIP-: net PSMA-TV decrease,118.0
+RECIP+ PCWG4-: total,115.0
+RECIP+ PCWG4-: in PCWG4 confirmation band,100.0
+RECIP+ PCWG4-: single new non-visceral lesion,15.0
 Lesion-based PD (PCWG4 or PPP) without RECIP PD,242.0
+  of which PSMA-TV increase <20%,242.0
   of which net PSMA-TV decrease,187.0
 "Median share of follow-up PSMA-TV from new lesions, patients with new lesions (%)",2.05

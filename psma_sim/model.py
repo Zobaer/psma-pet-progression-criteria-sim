@@ -254,11 +254,48 @@ CRITERIA = ("PCWG4", "RECIP", "PPP")
 PAIRS = (("PCWG4", "RECIP"), ("PCWG4", "PPP"), ("RECIP", "PPP"))
 
 
+def cohen_kappa(a, b) -> float:
+    """Cohen's kappa for two binary classifications (PD versus non-PD) of the same patients.
+
+    kappa = (p_o - p_e) / (1 - p_e), where p_o is the observed (percent) agreement and
+    p_e = p_A p_B + (1 - p_A)(1 - p_B) is the agreement expected by chance from the two PD rates
+    (Supplementary Methods VIII)."""
+    a = np.asarray(a, dtype=bool)
+    b = np.asarray(b, dtype=bool)
+    po = np.mean(a == b)
+    pa, pb = a.mean(), b.mean()
+    pe = pa * pb + (1 - pa) * (1 - pb)
+    return float((po - pe) / (1 - pe)) if pe < 1 else float("nan")
+
+
+def kappa_max(pa: float, pb: float) -> float:
+    """Largest kappa attainable by two classifications with PD rates pa and pb: the observed
+    agreement cannot exceed 1 - |pa - pb| when the rates differ."""
+    pe = pa * pb + (1 - pa) * (1 - pb)
+    return float((1 - abs(pa - pb) - pe) / (1 - pe)) if pe < 1 else float("nan")
+
+
+def landis_koch(k: float) -> str:
+    """Agreement category of Landis and Koch (1977) for a kappa reported to two decimals:
+    slight 0.00-0.20, fair 0.21-0.40, moderate 0.41-0.60, substantial 0.61-0.80,
+    almost perfect 0.81-1.00 (poor below 0)."""
+    k = round(float(k), 2)
+    if k < 0:
+        return "poor"
+    for upper, name in ((0.20, "slight"), (0.40, "fair"), (0.60, "moderate"), (0.80, "substantial")):
+        if k <= upper:
+            return name
+    return "almost perfect"
+
+
 def summarize(cls: pd.DataFrame) -> dict:
+    """PD rate of each criterion, and percent agreement and Cohen's kappa for each pair."""
     out = {}
     for c in CRITERIA:
         out[f"rate_{c}"] = cls[f"PD_{c}"].mean()
     for x, y in PAIRS:
         a, b = cls[f"PD_{x}"], cls[f"PD_{y}"]
         out[f"agree_{x}_{y}"] = np.mean(a == b)
+    for x, y in PAIRS:
+        out[f"kappa_{x}_{y}"] = cohen_kappa(cls[f"PD_{x}"], cls[f"PD_{y}"])
     return out

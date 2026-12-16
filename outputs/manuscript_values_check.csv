@@ -1,0 +1,194 @@
+document,location,quantity,reported,reproduced,match
+Manuscript,"Abstract, Methods",Synthetic patients,"1,000","1,000",True
+Manuscript,"Abstract, Methods",Model parameters varied in the sensitivity analysis,17,17,True
+Manuscript,"Abstract, Methods",Sensitivity-analysis iterations (random draws),"1,000","1,000",True
+Manuscript,"Abstract, Results","RECIP 1.0 PD rate, 0% confirmed (95% UI)",32.0% (UI 18.9-47.5%),32.0% (UI 18.9-47.5%),True
+Manuscript,"Abstract, Results","PCWG4 PD rate, 0% confirmed (95% UI)",36.2% (24.4-50.3%),36.2% (24.4-50.3%),True
+Manuscript,"Abstract, Results","PPP PD rate, 0% confirmed (95% UI)",54.0% (41.4-69.2%),54.0% (41.4-69.2%),True
+Manuscript,"Abstract, Results","PCWG4 PD rate, 50% and 100% confirmed",45.3% and 55.3%,45.3% and 55.3%,True
+Manuscript,"Abstract, Results","PPP PD rate, 50% and 100% confirmed",56.9% and 60.1%,56.9% and 60.1%,True
+Manuscript,"Abstract, Results","PPP most inclusive (% of iterations with 0%, 50%, 100% confirmed)",at least 99.9%,"100.0%, 100.0%, 99.9%",True
+Manuscript,"Abstract, Results","RECIP 1.0 most stringent, 0% confirmed (% of iterations)",69%,69%,True
+Manuscript,"Abstract, Results","RECIP 1.0 most stringent, 50% and 100% confirmed (% of iterations)",more than 99%,99.4% and 100.0%,True
+Manuscript,"Abstract, Results","PCWG4 vs PPP agreement and kappa, 0% confirmed",81.6%; kappa 0.64,81.6%; kappa 0.64,True
+Manuscript,"Abstract, Results","PCWG4 vs PPP agreement and kappa, 100% confirmed",91.2%; kappa 0.82,91.2%; kappa 0.82,True
+Manuscript,"Abstract, Results","PCWG4 vs PPP category: 0% substantial, 100% almost perfect",substantial; almost perfect,substantial; almost perfect,True
+Manuscript,"Abstract, Results","RECIP 1.0 vs PCWG4 agreement and kappa, 0% confirmed",72.8%; kappa 0.40,72.8%; kappa 0.40,True
+Manuscript,"Abstract, Results","RECIP 1.0 vs PPP agreement and kappa, 0% confirmed",74.0%; kappa 0.49,74.0%; kappa 0.49,True
+Manuscript,"Abstract, Results","PD by PCWG4 or PPP but not RECIP 1.0; of these, net PSMA-TV decrease (n, %)",242 patients ... 187 (77.3%),242 patients ... 187 (77.3%),True
+Manuscript,2.1,Confirmation scenarios (% confirmed),"0%, 50% and 100%","0%, 50% and 100%",True
+Manuscript,2.2.1,"Baseline PSA target, median (IQR), ng/mL",139 ng/mL (IQR 37-427 ng/mL),139 ng/mL (IQR 37-427 ng/mL),True
+Manuscript,2.2.1,"Baseline PSMA-TV target, median (IQR), mL","708 mL (IQR 242-1,946 mL)","708 mL (IQR 242-1,946 mL)",True
+Manuscript,2.2.1,Correlation of log PSA and log PSMA-TV (before truncation),0.55,0.55,True
+Manuscript,2.2.1,Truncation ranges: PSA (ng/mL) and PSMA-TV (mL),"0.5-5,000 ng/mL ... 5-5,000 mL","0.5-5,000 ng/mL ... 5-5,000 mL",True
+Manuscript,2.2.3,Lesion detection threshold (mL),0.5 mL,0.5 mL,True
+Manuscript,2.2.3,Calibration target: PSMA-TV increase of at least 20% (%),(36%),(36%),True
+Manuscript,2.2.3,"Calibration targets: PSA decline >=50%, PSA rise >=25% (%), Spearman correlation",(38.7%) ... (32.3%) ... 0.6,(38.7%) ... (32.3%) ... 0.6,True
+Manuscript,2.2.3,PSA progression: relative rise (%) and absolute rise (ng/mL),25% and at least 2 ng/mL,25% and at least 2 ng/mL,True
+Manuscript,2.2.4,Calibration targets: new lesions by PSMA-TV category (%),(31%) ... (59%) ... (89%),(31%) ... (59%) ... (89%),True
+Manuscript,2.2.4,"Calibration targets: 1, 2-3, 4-5, >=6 new lesions among patients with any (%)","9%, 20%, 18% and 53%","9%, 20%, 18% and 53%",True
+Manuscript,2.2.4,New non-pulmonary visceral lesion: % of patients with new lesions; % of cohort,12% ... about 7%,12% ... about 7%,True
+Manuscript,2.2.4,"Sites of other new lesions: bone, distant nodes, pelvic nodes, lung","0.68, 0.14, 0.12 and 0.06","0.68, 0.14, 0.12 and 0.06",True
+Manuscript,2.2.4,Target osseous share of new lesions (%),64%,64%,True
+Manuscript,2.2.4,Median volume of a new lesion (mL),2 mL,2 mL,True
+Manuscript,2.3.2,RECIP 1.0 PSMA-TV rise threshold (%),20%,20%,True
+Manuscript,2.3.3,PPP criterion C lesion-volume increase threshold (%),30%,30%,True
+Manuscript,2.4,Parameter sets and patients per set in the sensitivity analysis,"1,000 ... 1,000-patient","1,000 ... 1,000-patient",True
+Manuscript,2.2.3,PSA progression flag = rise >=25% and >=2 ng/mL,"holds for all 1,000 patients","holds for 1,000 of 1,000 patients",True
+Manuscript,2.3.1,"PCWG4 PD, 0% confirmed = new non-pulmonary visceral lesion or >=6 new lesions","holds for all 1,000 patients","holds for 1,000 of 1,000 patients",True
+Manuscript,2.3.1,"PCWG4 PD, 100% confirmed = above, or 2-5 new lesions","holds for all 1,000 patients","holds for 1,000 of 1,000 patients",True
+Manuscript,2.3.2,RECIP 1.0 PD = >=1 new lesion and PSMA-TV rise >=20% (every scenario),"holds for all 1,000 patients","holds for 1,000 of 1,000 patients",True
+Manuscript,2.3.3,"PPP PD, 0% confirmed = criterion A (>=2 new distant) or B (1 new distant with PSA progression)","holds for all 1,000 patients","holds for 1,000 of 1,000 patients",True
+Manuscript,2.3.3,"PPP PD, 100% confirmed = A or B or C (existing lesion +30% with PSA progression)","holds for all 1,000 patients","holds for 1,000 of 1,000 patients",True
+Manuscript,"2.3.1, 2.3.3, Discussion","Scenarios nested: PD at 0% implies PD at 50% implies PD at 100% (PCWG4, PPP)","holds for all 1,000 patients","holds for 1,000 of 1,000 patients",True
+Manuscript,"Results, paragraph 1","Baseline PSA, median (IQR), ng/mL",130.6 ng/mL (IQR 41.1-443.7),130.6 ng/mL (IQR 41.1-443.7),True
+Manuscript,"Results, paragraph 1","Baseline PSMA-TV, median (IQR), mL","789.5 mL (IQR 283.3-1,978.9)","789.5 mL (IQR 283.3-1,978.9)",True
+Manuscript,"Results, paragraph 1","Baseline lesions, median (IQR)",18 baseline lesions (IQR 11-30),18 baseline lesions (IQR 11-30),True
+Manuscript,"Results, paragraph 1","Change in PSMA-TV, median (IQR), %",−4.8% (IQR −38.9% to 48.6%),−4.8% (IQR −38.9% to 48.6%),True
+Manuscript,"Results, paragraph 1",PSMA-TV increase of at least 20% (%),37.1%,37.1%,True
+Manuscript,"Results, paragraph 1",Any new lesion; >=2; >=6 new lesions; new non-pulmonary visceral lesion (%),58.9% ... 54.9% ... 33.6% ... 7.1%,58.9% ... 54.9% ... 33.6% ... 7.1%,True
+Manuscript,"Results, paragraph 1","PCWG4 confirmation band (2-5 new lesions, no new visceral lesion), n (%)",191 patients (19.1%),191 patients (19.1%),True
+Manuscript,"Results, paragraph 1",PSA decline of at least 50%; PSA progression (%),40.6% ... 29.7%,40.6% ... 29.7%,True
+Manuscript,"Results, paragraph 2","RECIP 1.0, PCWG4 and PPP PD rates, 0% confirmed (95% UI)","32.0% ... (UI 18.9-47.5%), ... 36.2% (UI 24.4-50.3%) ... 54.0% (UI 41.4-69.2%)","32.0% ... (UI 18.9-47.5%), ... 36.2% (UI 24.4-50.3%) ... 54.0% (UI 41.4-69.2%)",True
+Manuscript,"Results, paragraph 2",PPP PD by criterion A; by criterion B; awaiting confirmation under criterion C (n),524 ... 16 ... 61,524 ... 16 ... 61,True
+Manuscript,"Results, paragraph 2",PCWG4 at 50% and 100%; PPP at 50% and 100% confirmed (%),45.3% and 55.3% ... 56.9% and 60.1%,45.3% and 55.3% ... 56.9% and 60.1%,True
+Manuscript,"Results, paragraph 2",RECIP 1.0 rate unchanged by confirmation,unchanged,"32.0%, 32.0%, 32.0%",True
+Manuscript,"Results, paragraph 2","Patients whose classification confirmation can change: PCWG4 band, PPP criterion C (n)",191 ... 61,191 ... 61,True
+Manuscript,"Results, paragraph 2","Rise in PD rate per 10% more confirmed: PCWG4, PPP (percentage points)",about 1.9 percentage points ... about 0.6 points,about 1.9 percentage points ... about 0.6 points,True
+Manuscript,"Results, paragraph 3",PCWG4 vs PPP: agreement and kappa at 0% and at 100% confirmed,(81.6%; kappa 0.64) ... (91.2%; kappa 0.82),(81.6%; kappa 0.64) ... (91.2%; kappa 0.82),True
+Manuscript,"Results, paragraph 3",Agreement involving RECIP 1.0 is fair to moderate in every scenario,fair to moderate,"fair, moderate",True
+Manuscript,"Results, paragraph 3",Range of kappa across scenarios: RECIP 1.0 vs PCWG4; RECIP 1.0 vs PPP,0.40 to 0.49 ... 0.41 to 0.49,0.40 to 0.49 ... 0.41 to 0.49,True
+Manuscript,"Results, paragraph 4",PD by PCWG4 or PPP but not RECIP 1.0 (n); all with PSMA-TV increase below 20%,All 242,All 242,True
+Manuscript,"Results, paragraph 4",... of which PSMA-TV increase below 20% (n),242,242,True
+Manuscript,"Results, paragraph 4","... of which net PSMA-TV decrease, n (%)",187 of them (77.3%),187 of them (77.3%),True
+Manuscript,"Results, paragraph 4","PD by PPP but not PCWG4; of these in the PCWG4 confirmation band, n (%)",181 patients ... 174 (96.1%),181 patients ... 174 (96.1%),True
+Manuscript,"Results, paragraph 4",PD by RECIP 1.0 but not PPP; PD by PCWG4 but not PPP (n),only 20 ... only 3,only 20 ... only 3,True
+Manuscript,"Results, paragraph 4","PD by PCWG4 only vs RECIP 1.0; RECIP 1.0 only vs PCWG4; of these, in the PCWG4 band (n)","157 ... 115 ... Of these 115, 100","157 ... 115 ... Of these 115, 100",True
+Manuscript,"Results, paragraph 5","PPP highest rate in at least 99.9% of iterations in every scenario (% at 0%, 50%, 100%)",at least 99.9%,"100.0%, 100.0%, 99.9%",True
+Manuscript,"Results, paragraph 5","RECIP 1.0 lowest rate, 0% confirmed (% of iterations)",69.4%,69.4%,True
+Manuscript,"Results, paragraph 5","RECIP 1.0 lowest rate, 50% and 100% confirmed (% of iterations)",99.4% and 100%,99.4% and 100%,True
+Manuscript,"Discussion, paragraph 1",Range of PD rates at 0% confirmed; highest rate with confirmation (%),32.0% ... 54.0% ... 60.1%,32.0% ... 54.0% ... 60.1%,True
+Manuscript,"Discussion, paragraph 1",Kappa of RECIP 1.0 with either lesion-based criterion no better than moderate,no better than moderate,highest kappa 0.49,True
+Manuscript,"Discussion, paragraph 2",More than three-quarters of lesion-based PD without RECIP 1.0 PD had a net decrease,more than three-quarters,77.3%,True
+Manuscript,"Discussion, paragraph 3",About one in five patients in the PCWG4 confirmation band,one in five,19.1%,True
+Manuscript,"Discussion, paragraph 3",Nearly all PD by PPP but not PCWG4 were in the band,nearly all,96.1%,True
+Manuscript,"Discussion, paragraph 3",Full confirmation raised PCWG4 vs PPP agreement above 90%,above 90%,91.2%,True
+Manuscript,"Discussion, paragraph 3",Half confirmation: RECIP 1.0 most stringent in nearly all parameter sets,nearly all,99.4%,True
+Manuscript,Conclusion,PD rates at 0% confirmed and highest with confirmation (%),32.0% to 54.0% ... 60.1%,32.0% to 54.0% ... 60.1%,True
+Manuscript,Conclusion,"Range of pairwise agreement (%) and kappa, 0% confirmed",72.8% to 81.6% (kappa 0.40 to 0.64),72.8% to 81.6% (kappa 0.40 to 0.64),True
+Manuscript,"Table II, 0% confirmed",Progression rate (%): PCWG4 (95% UI),36.2 (24.4-50.3),36.2 (24.4-50.3),True
+Manuscript,"Table II, 0% confirmed","Progression rate (%): PCWG4, as written in outputs/table2_rates_agreement_kappa.csv",36.2 (24.4-50.3),36.2 (24.4-50.3),True
+Manuscript,"Table II, 50% confirmed",Progression rate (%): PCWG4 (95% UI),45.3 (33.8-59.6),45.3 (33.8-59.6),True
+Manuscript,"Table II, 50% confirmed","Progression rate (%): PCWG4, as written in outputs/table2_rates_agreement_kappa.csv",45.3 (33.8-59.6),45.3 (33.8-59.6),True
+Manuscript,"Table II, 100% confirmed",Progression rate (%): PCWG4 (95% UI),55.3 (41.8-69.6),55.3 (41.8-69.6),True
+Manuscript,"Table II, 100% confirmed","Progression rate (%): PCWG4, as written in outputs/table2_rates_agreement_kappa.csv",55.3 (41.8-69.6),55.3 (41.8-69.6),True
+Manuscript,"Table II, 0% confirmed",Progression rate (%): RECIP 1.0 (95% UI),32.0 (18.9-47.5),32.0 (18.9-47.5),True
+Manuscript,"Table II, 0% confirmed","Progression rate (%): RECIP 1.0, as written in outputs/table2_rates_agreement_kappa.csv",32.0 (18.9-47.5),32.0 (18.9-47.5),True
+Manuscript,"Table II, 50% confirmed",Progression rate (%): RECIP 1.0 (95% UI),32.0 (18.9-47.5),32.0 (18.9-47.5),True
+Manuscript,"Table II, 50% confirmed","Progression rate (%): RECIP 1.0, as written in outputs/table2_rates_agreement_kappa.csv",32.0 (18.9-47.5),32.0 (18.9-47.5),True
+Manuscript,"Table II, 100% confirmed",Progression rate (%): RECIP 1.0 (95% UI),32.0 (18.9-47.5),32.0 (18.9-47.5),True
+Manuscript,"Table II, 100% confirmed","Progression rate (%): RECIP 1.0, as written in outputs/table2_rates_agreement_kappa.csv",32.0 (18.9-47.5),32.0 (18.9-47.5),True
+Manuscript,"Table II, 0% confirmed",Progression rate (%): PPP (95% UI),54.0 (41.4-69.2),54.0 (41.4-69.2),True
+Manuscript,"Table II, 0% confirmed","Progression rate (%): PPP, as written in outputs/table2_rates_agreement_kappa.csv",54.0 (41.4-69.2),54.0 (41.4-69.2),True
+Manuscript,"Table II, 50% confirmed",Progression rate (%): PPP (95% UI),56.9 (44.4-72.4),56.9 (44.4-72.4),True
+Manuscript,"Table II, 50% confirmed","Progression rate (%): PPP, as written in outputs/table2_rates_agreement_kappa.csv",56.9 (44.4-72.4),56.9 (44.4-72.4),True
+Manuscript,"Table II, 100% confirmed",Progression rate (%): PPP (95% UI),60.1 (47.6-75.5),60.1 (47.6-75.5),True
+Manuscript,"Table II, 100% confirmed","Progression rate (%): PPP, as written in outputs/table2_rates_agreement_kappa.csv",60.1 (47.6-75.5),60.1 (47.6-75.5),True
+Manuscript,"Table II, 0% confirmed",Pairwise agreement (%): PCWG4 vs RECIP 1.0 (95% UI),72.8 (66.2-80.8),72.8 (66.2-80.8),True
+Manuscript,"Table II, 0% confirmed","Pairwise agreement (%): PCWG4 vs RECIP 1.0, as written in outputs/table2_rates_agreement_kappa.csv",72.8 (66.2-80.8),72.8 (66.2-80.8),True
+Manuscript,"Table II, 50% confirmed",Pairwise agreement (%): PCWG4 vs RECIP 1.0 (95% UI),72.5 (65.0-80.9),72.5 (65.0-80.9),True
+Manuscript,"Table II, 50% confirmed","Pairwise agreement (%): PCWG4 vs RECIP 1.0, as written in outputs/table2_rates_agreement_kappa.csv",72.5 (65.0-80.9),72.5 (65.0-80.9),True
+Manuscript,"Table II, 100% confirmed",Pairwise agreement (%): PCWG4 vs RECIP 1.0 (95% UI),73.7 (62.3-82.4),73.7 (62.3-82.4),True
+Manuscript,"Table II, 100% confirmed","Pairwise agreement (%): PCWG4 vs RECIP 1.0, as written in outputs/table2_rates_agreement_kappa.csv",73.7 (62.3-82.4),73.7 (62.3-82.4),True
+Manuscript,"Table II, 0% confirmed",Pairwise agreement (%): PCWG4 vs PPP (95% UI),81.6 (71.0-87.7),81.6 (71.0-87.7),True
+Manuscript,"Table II, 0% confirmed","Pairwise agreement (%): PCWG4 vs PPP, as written in outputs/table2_rates_agreement_kappa.csv",81.6 (71.0-87.7),81.6 (71.0-87.7),True
+Manuscript,"Table II, 50% confirmed",Pairwise agreement (%): PCWG4 vs PPP (95% UI),86.6 (79.2-90.5),86.6 (79.2-90.5),True
+Manuscript,"Table II, 50% confirmed","Pairwise agreement (%): PCWG4 vs PPP, as written in outputs/table2_rates_agreement_kappa.csv",86.6 (79.2-90.5),86.6 (79.2-90.5),True
+Manuscript,"Table II, 100% confirmed",Pairwise agreement (%): PCWG4 vs PPP (95% UI),91.2 (84.7-94.8),91.2 (84.7-94.8),True
+Manuscript,"Table II, 100% confirmed","Pairwise agreement (%): PCWG4 vs PPP, as written in outputs/table2_rates_agreement_kappa.csv",91.2 (84.7-94.8),91.2 (84.7-94.8),True
+Manuscript,"Table II, 0% confirmed",Pairwise agreement (%): RECIP 1.0 vs PPP (95% UI),74.0 (63.8-83.3),74.0 (63.8-83.3),True
+Manuscript,"Table II, 0% confirmed","Pairwise agreement (%): RECIP 1.0 vs PPP, as written in outputs/table2_rates_agreement_kappa.csv",74.0 (63.8-83.3),74.0 (63.8-83.3),True
+Manuscript,"Table II, 50% confirmed",Pairwise agreement (%): RECIP 1.0 vs PPP (95% UI),71.3 (60.5-79.8),71.3 (60.5-79.8),True
+Manuscript,"Table II, 50% confirmed","Pairwise agreement (%): RECIP 1.0 vs PPP, as written in outputs/table2_rates_agreement_kappa.csv",71.3 (60.5-79.8),71.3 (60.5-79.8),True
+Manuscript,"Table II, 100% confirmed",Pairwise agreement (%): RECIP 1.0 vs PPP (95% UI),68.1 (57.8-77.2),68.1 (57.8-77.2),True
+Manuscript,"Table II, 100% confirmed","Pairwise agreement (%): RECIP 1.0 vs PPP, as written in outputs/table2_rates_agreement_kappa.csv",68.1 (57.8-77.2),68.1 (57.8-77.2),True
+Manuscript,"Table II, 0% confirmed",Cohen's kappa: PCWG4 vs RECIP 1.0 (95% UI),0.40 (0.28-0.54),0.40 (0.28-0.54),True
+Manuscript,"Table II, 0% confirmed","Cohen's kappa: PCWG4 vs RECIP 1.0, as written in outputs/table2_rates_agreement_kappa.csv",0.40 (0.28-0.54),0.40 (0.28-0.54),True
+Manuscript,"Table II, 50% confirmed",Cohen's kappa: PCWG4 vs RECIP 1.0 (95% UI),0.43 (0.30-0.59),0.43 (0.30-0.59),True
+Manuscript,"Table II, 50% confirmed","Cohen's kappa: PCWG4 vs RECIP 1.0, as written in outputs/table2_rates_agreement_kappa.csv",0.43 (0.30-0.59),0.43 (0.30-0.59),True
+Manuscript,"Table II, 100% confirmed",Cohen's kappa: PCWG4 vs RECIP 1.0 (95% UI),0.49 (0.31-0.65),0.49 (0.31-0.65),True
+Manuscript,"Table II, 100% confirmed","Cohen's kappa: PCWG4 vs RECIP 1.0, as written in outputs/table2_rates_agreement_kappa.csv",0.49 (0.31-0.65),0.49 (0.31-0.65),True
+Manuscript,"Table II, 0% confirmed",Cohen's kappa: PCWG4 vs PPP (95% UI),0.64 (0.46-0.75),0.64 (0.46-0.75),True
+Manuscript,"Table II, 0% confirmed","Cohen's kappa: PCWG4 vs PPP, as written in outputs/table2_rates_agreement_kappa.csv",0.64 (0.46-0.75),0.64 (0.46-0.75),True
+Manuscript,"Table II, 50% confirmed",Cohen's kappa: PCWG4 vs PPP (95% UI),0.74 (0.59-0.81),0.74 (0.59-0.81),True
+Manuscript,"Table II, 50% confirmed","Cohen's kappa: PCWG4 vs PPP, as written in outputs/table2_rates_agreement_kappa.csv",0.74 (0.59-0.81),0.74 (0.59-0.81),True
+Manuscript,"Table II, 100% confirmed",Cohen's kappa: PCWG4 vs PPP (95% UI),0.82 (0.68-0.89),0.82 (0.68-0.89),True
+Manuscript,"Table II, 100% confirmed","Cohen's kappa: PCWG4 vs PPP, as written in outputs/table2_rates_agreement_kappa.csv",0.82 (0.68-0.89),0.82 (0.68-0.89),True
+Manuscript,"Table II, 0% confirmed",Cohen's kappa: RECIP 1.0 vs PPP (95% UI),0.49 (0.33-0.66),0.49 (0.33-0.66),True
+Manuscript,"Table II, 0% confirmed","Cohen's kappa: RECIP 1.0 vs PPP, as written in outputs/table2_rates_agreement_kappa.csv",0.49 (0.33-0.66),0.49 (0.33-0.66),True
+Manuscript,"Table II, 50% confirmed",Cohen's kappa: RECIP 1.0 vs PPP (95% UI),0.45 (0.29-0.60),0.45 (0.29-0.60),True
+Manuscript,"Table II, 50% confirmed","Cohen's kappa: RECIP 1.0 vs PPP, as written in outputs/table2_rates_agreement_kappa.csv",0.45 (0.29-0.60),0.45 (0.29-0.60),True
+Manuscript,"Table II, 100% confirmed",Cohen's kappa: RECIP 1.0 vs PPP (95% UI),0.41 (0.26-0.55),0.41 (0.26-0.55),True
+Manuscript,"Table II, 100% confirmed","Cohen's kappa: RECIP 1.0 vs PPP, as written in outputs/table2_rates_agreement_kappa.csv",0.41 (0.26-0.55),0.41 (0.26-0.55),True
+Manuscript,"Table II, 0% confirmed",Agreement category: PCWG4 vs RECIP 1.0,fair,fair,True
+Manuscript,"Table II, 50% confirmed",Agreement category: PCWG4 vs RECIP 1.0,moderate,moderate,True
+Manuscript,"Table II, 100% confirmed",Agreement category: PCWG4 vs RECIP 1.0,moderate,moderate,True
+Manuscript,"Table II, 0% confirmed",Agreement category: PCWG4 vs PPP,substantial,substantial,True
+Manuscript,"Table II, 50% confirmed",Agreement category: PCWG4 vs PPP,substantial,substantial,True
+Manuscript,"Table II, 100% confirmed",Agreement category: PCWG4 vs PPP,almost perfect,almost perfect,True
+Manuscript,"Table II, 0% confirmed",Agreement category: RECIP 1.0 vs PPP,moderate,moderate,True
+Manuscript,"Table II, 50% confirmed",Agreement category: RECIP 1.0 vs PPP,moderate,moderate,True
+Manuscript,"Table II, 100% confirmed",Agreement category: RECIP 1.0 vs PPP,moderate,moderate,True
+Manuscript,Figure 5,"PD by PCWG4, not RECIP 1.0: total (printed at the bar end) and segments (tv_decrease, tv_rise_lt20)",157 = 118 + 39,157 = 118 + 39,True
+Manuscript,Figure 5,"PD by RECIP 1.0, not PCWG4: total (printed at the bar end) and segments (pcwg4_band, single_new)",115 = 100 + 15,115 = 100 + 15,True
+Manuscript,Figure 5,"PD by PPP, not PCWG4: total (printed at the bar end) and segments (pcwg4_band, single_new)",181 = 174 + 7,181 = 174 + 7,True
+Manuscript,Figure 5,"PD by PCWG4, not PPP: total (printed at the bar end) and segments (one_distant_no_psa)",3 = 3,3 = 3,True
+Manuscript,Figure 5,"PD by PPP, not RECIP 1.0: total (printed at the bar end) and segments (tv_decrease, tv_rise_lt20)",240 = 186 + 54,240 = 186 + 54,True
+Manuscript,Figure 5,"PD by RECIP 1.0, not PPP: total (printed at the bar end) and segments (one_distant_no_psa, local_only)",20 = 16 + 4,20 = 16 + 4,True
+Supplement,Section I,Correlation rho of log PSA and log PSMA-TV,ρ = 0.55,ρ = 0.55,True
+Supplement,Section I,"Truncation ranges: PSA (ng/mL), PSMA-TV (mL)","0.5-5,000 ng/mL ... 5-5,000 mL","0.5-5,000 ng/mL ... 5-5,000 mL",True
+Supplement,Section I,"Underlying log-normal: PSA median (IQR), ng/mL; PSMA-TV median (IQR), mL","236.2 ng/mL (IQR 59.8-932.3) ... 1,653 mL (IQR 412-6,639)","236.2 ng/mL (IQR 59.8-932.3) ... 1,653 mL (IQR 412-6,638)",True
+Supplement,Section I,"Targets: PSA median (IQR), ng/mL; PSMA-TV median (IQR), mL","139 ng/mL (IQR 37-427) and 708 mL (IQR 242-1,946)","139 ng/mL (IQR 37-427) and 708 mL (IQR 242-1,946)",True
+Supplement,Section I,"50,000-patient run: retained PSA median (IQR), ng/mL; PSMA-TV median (IQR), mL","132.3 ng/mL (IQR 38.5-432.9) and 735 mL (IQR 238-1,869)","132.3 ng/mL (IQR 38.5-432.9) and 735 mL (IQR 238-1,869)",True
+Supplement,Section I,"50,000-patient run: Spearman correlation of baseline PSA and PSMA-TV (0.36 in the 1,000-patient base-case cohort, Supplementary Table I)",0.38,0.38,True
+Supplement,Section II,Baseline lesions at median PSMA-TV; slope; median PSMA-TV (mL); residual SD; limits,"ln 18 + 0.45 (ln PSMA-TV₀ − ln708) + e, e ∼ N(0, 0.42²) ... 1-80","ln 18 + 0.45 (ln PSMA-TV₀ − ln708) + e, e ∼ N(0, 0.42²) ... 1-80",True
+Supplement,Section II,Sensitivity range of baseline lesions at the median volume,varied from 10 to 30,varied from 10 to 30,True
+Supplement,Section II,"Dirichlet concentration: 0.9 times site factors (bone, pelvic, distant nodes, viscera, lung)",0.9 times ... 1.0 ... 1.3 ... 1.2 ... 1.8 ... 0.8,0.9 times ... 1.0 ... 1.3 ... 1.2 ... 1.8 ... 0.8,True
+Supplement,Section III,"Involvement probabilities (bone, pelvic nodes, distant nodes, viscera, lung)",0.92 ... 0.50 ... 0.45 ... 0.15 ... 0.09,0.92 ... 0.50 ... 0.45 ... 0.15 ... 0.09,True
+Supplement,Section III,Allocation weights (same order),"6.0, 1.5, 1.5, 0.6 and 0.4","6.0, 1.5, 1.5, 0.6 and 0.4",True
+Supplement,Section IV,"Response of existing disease mu_R, sigma_R; lesion heterogeneity sigma_L",μ_(R) = −0.083 and σ_(R) = 0.599 ... σ_(L) = 0.50,μ_(R) = −0.083 and σ_(R) = 0.599 ... σ_(L) = 0.50,True
+Supplement,Section IV,Detection threshold (mL); new-lesion volume median (mL) and log SD,"0.5 mL ... N(ln 2, 0.8²)","0.5 mL ... N(ln 2, 0.8²)",True
+Supplement,Section V,"PSA change alpha, beta, SD of epsilon","α = −0.288, β = 1.156 and σ_(ε) = 0.973","α = −0.288, β = 1.156 and σ_(ε) = 0.973",True
+Supplement,Section V,"Targets: PSA decline >=50%, rise >=25% (%), Spearman correlation",(38.7%) ... (32.3%) ... 0.6,(38.7%) ... (32.3%) ... 0.6,True
+Supplement,Section V,PSA progression: rise of at least 25% and at least 2 ng/mL,25% ... 2 ng/mL,25% ... 2 ng/mL,True
+Supplement,Section VI,New-lesion logistic intercept b0 and slope b1,0.658 ... 1.947,0.658 ... 1.947,True
+Supplement,Section VI,Targets: new lesions by PSMA-TV category (%),(31%) ... (59%) ... (89%),(31%) ... (59%) ... (89%),True
+Supplement,Section VI,"New-lesion count mu_N, sigma_N, upper limit",1.737 ... 1.230 ... 50,1.737 ... 1.230 ... 50,True
+Supplement,Section VI,New visceral lesion in % of patients with new lesions; second one in % of these,12% ... 30%,12% ... 30%,True
+Supplement,Section VI,"Sites of other new lesions: bone, distant nodes, pelvic nodes, lung","0.68, 0.14, 0.12 and 0.06","0.68, 0.14, 0.12 and 0.06",True
+Supplement,Section VII,Parameters varied; iterations; patients per iteration,"17 ... 1,000 ... 1,000","17 ... 1,000 ... 1,000",True
+Supplement,Section VII,Confirmation scenarios in every iteration (% confirmed),"0%, 50% and 100%","0%, 50% and 100%",True
+Supplement,Section VIII,"PCWG4 vs PPP, 0% confirmed: kappa, maximum kappa, PD rates (%), PD by PPP only, PD by PCWG4 only",kappa of 0.64 ... maximum of 0.65 ... 36.2% and 54.0% ... (181 ... only 3,kappa of 0.64 ... maximum of 0.65 ... 36.2% and 54.0% ... (181 ... only 3,True
+Supplement,Supplementary Table I,"Baseline PSA: truncation; target median (IQR); underlying median (IQR); achieved (n = 50,000)","0.5-5,000 ... 139 ng/mL (IQR 37-427) ... 236.2 (IQR 59.8-932.3) ... 132.3 (38.5-432.9)","0.5-5,000 ... 139 ng/mL (IQR 37-427) ... 236.2 (IQR 59.8-932.3) ... 132.3 (38.5-432.9)",True
+Supplement,Supplementary Table I,"Baseline PSMA-TV: truncation; target median (IQR); underlying median (IQR); achieved (n = 50,000)","5-5,000 ... 708 mL (IQR 242-1,946) ... 1,653 (IQR 412-6,639) ... 735 (238-1,869)","5-5,000 ... 708 mL (IQR 242-1,946) ... 1,653 (IQR 412-6,638) ... 735 (238-1,869)",True
+Supplement,Supplementary Table I,Sensitivity ranges of the PSA and PSMA-TV medians,Median 42-485 ng/mL ... Median 357-731 mL,Median 42-485 ng/mL ... Median 357-731 mL,True
+Supplement,Supplementary Table I,Correlation of log PSA0 and log PSMA-TV0: value; Spearman in the base-case cohort; range,0.55 ... Spearman 0.36 ... 0.3-0.8,0.55 ... Spearman 0.36 ... 0.3-0.8,True
+Supplement,Supplementary Table I,Baseline lesion count: model; median (IQR) in the base-case cohort; range,"ln 18 + 0.45 (ln PSMA-TV₀ - ln 708) + e, e ~ N(0, 0.42²); limited to 1-80 ... Median 18 (IQR 11-30) ... 10-30","ln 18 + 0.45 (ln PSMA-TV₀ - ln 708) + e, e ~ N(0, 0.42²); limited to 1-80 ... Median 18 (IQR 11-30) ... 10-30",True
+Supplement,Supplementary Table I,Compartment involvement probabilities,0.92 ... 0.50 ... 0.45 ... 0.15 ... 0.09,0.92 ... 0.50 ... 0.45 ... 0.15 ... 0.09,True
+Supplement,Supplementary Table I,Lesion allocation weights,6.0 ... 1.5 ... 1.5 ... 0.6 ... 0.4,6.0 ... 1.5 ... 1.5 ... 0.6 ... 0.4,True
+Supplement,Supplementary Table I,Dirichlet concentration of lesion volumes,0.9 times 1.0 ... 1.3 ... 1.2 ... 1.8 ... 0.8,0.9 times 1.0 ... 1.3 ... 1.2 ... 1.8 ... 0.8,True
+Supplement,Supplementary Table I,"Response ln R: N(mean, SD^2); achieved and target quartiles of PSMA-TV change (%)","N(-0.083, 0.599²) ... quartiles -38.1%, -3.4%, 49.3% (target -39.8%, -2.2%, 46.2%)","N(-0.083, 0.599²) ... quartiles -38.1%, -3.4%, 49.3% (target -39.8%, -2.2%, 46.2%)",True
+Supplement,Supplementary Table I,"PSMA-TV decrease >=30%, stable, increase >=20%: achieved (target), %",31.2% (41.9%) ... 32.0% (21.8%) ... 36.8% (36.3%),31.2% (41.9%) ... 32.0% (21.8%) ... 36.8% (36.3%),True
+Supplement,Supplementary Table I,"Sensitivity range of ln R: mean +/-, SD +/- %",Mean ±0.25; SD ±25%,Mean ±0.25; SD ±25%,True
+Supplement,Supplementary Table I,Lesion-level heterogeneity sigma_L; range,0.50 ... 0.3-0.8,0.50 ... 0.3-0.8,True
+Supplement,Supplementary Table I,Detection threshold (mL),0.5 mL,0.5 mL,True
+Supplement,Supplementary Table I,"P(any new lesion): b0, b1; achieved by category (target); overall (target), %","b₀ = 0.658, b₁ = 1.947 ... 28.7%, 61.0% and 84.7% ... (target 31%, 59%, 89%); 59.6% overall (58%)","b₀ = 0.658, b₁ = 1.947 ... 28.7%, 61.0% and 84.7% ... (target 31%, 59%, 89%); 59.6% overall (58%)",True
+Supplement,Supplementary Table I,"Sensitivity range: b0 +/-, b1 +/- %",b₀ ±0.5; b₁ ±50%,b₀ ±0.5; b₁ ±50%,True
+Supplement,Supplementary Table I,"Number of new lesions: mu_N, sigma_N, limit; achieved 1, 2-3, 4-5, >=6 (target), %","μ_(N) = 1.737, σ_(N) = 1.230, limited to 50 ... 7.9%, 22.6%, 15.5%, 54.1% (target 8.9%, 20.0%, 17.8%, 53.3%)","μ_(N) = 1.737, σ_(N) = 1.230, limited to 50 ... 7.9%, 22.6%, 15.5%, 54.1% (target 8.9%, 20.0%, 17.8%, 53.3%)",True
+Supplement,Supplementary Table I,"Sensitivity range: mu_N +/-, sigma_N +/- %",±0.4; ±25%,±0.4; ±25%,True
+Supplement,Supplementary Table I,New non-pulmonary visceral lesion: % of patients with new lesions; second one; achieved (target) % of all; range,12% ... 30% ... 7.0% of all patients (about 7%) ... 5%-25%,12% ... 30% ... 7.0% of all patients (about 7%) ... 5%-25%,True
+Supplement,Supplementary Table I,Sites of other new lesions; osseous share achieved (target); pelvic-share range,"Bone 0.68, distant nodes 0.14, pelvic nodes 0.12, lung 0.06 ... 67.1% ... (64% ... Pelvic share 5%-25%","Bone 0.68, distant nodes 0.14, pelvic nodes 0.12, lung 0.06 ... 67.1% ... (64% ... Pelvic share 5%-25%",True
+Supplement,Supplementary Table I,"Volume of each new lesion: median (mL), log SD; range of the median (mL)","N(ln 2 mL, 0.8²) ... Median 1-5 mL","N(ln 2 mL, 0.8²) ... Median 1-5 mL",True
+Supplement,Supplementary Table I,"PSA change alpha, beta, SD; achieved (target) decline >=50%, rise >=25%, Spearman","α = -0.288, β = 1.156, SD of ε = 0.973 ... 38.3% (38.7%); ... 32.6% (32.3%); ... 0.60 (0.60)","α = -0.288, β = 1.156, SD of ε = 0.973 ... 38.3% (38.7%); ... 32.6% (32.3%); ... 0.60 (0.60)",True
+Supplement,Supplementary Table I,"Sensitivity range: alpha +/-, beta +/- %, SD +/- %",α ±0.3; β ±50%; SD ±25%,α ±0.3; β ±50%; SD ±25%,True
+Supplement,Supplementary Table I,"Classification thresholds: PSA rise (%), absolute (ng/mL); RECIP 1.0 (%); PPP criterion C (%)",rise ≥25% and ≥2 ng/mL; ... ≥20%; ... ≥30%,rise ≥25% and ≥2 ng/mL; ... ≥20%; ... ≥30%,True
