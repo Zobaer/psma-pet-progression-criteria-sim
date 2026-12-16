@@ -8,12 +8,12 @@ quantity,target,achieved,source
 "PSMA-TV change, Q1 (%)",-39.8,-38.08,Gafita 2022
 "PSMA-TV change, median (%)",-2.2,-3.43,Gafita 2022
 "PSMA-TV change, Q3 (%)",46.2,49.31,Gafita 2022
-PSMA-TV decrease >=30% (%),41.9,31.2,"Gafita 2022 (not matched, see Supplementary Table I)"
-PSMA-TV stable (%),21.8,32.0,"Gafita 2022 (not matched, see Supplementary Table I)"
+PSMA-TV decrease >=30% (%),37.1,31.2,"Gafita 2022, corrected 2023 (not matched, see Supplementary Table I)"
+PSMA-TV stable (%),26.6,32.0,"Gafita 2022, corrected 2023 (not matched, see Supplementary Table I)"
 PSMA-TV increase >=20% (%),36.3,36.8,Gafita 2022
-New lesions | decrease >=30% (%),31.0,28.7,Gafita 2022
-New lesions | stable (%),59.0,61.0,Gafita 2022
-New lesions | increase >=20% (%),89.0,84.7,Gafita 2022
+New lesions | decrease >=30% (%),28.0,28.7,"Gafita 2022, corrected 2023"
+New lesions | stable (%),61.0,61.0,"Gafita 2022, corrected 2023"
+New lesions | increase >=20% (%),87.0,84.7,"Gafita 2022, corrected 2023"
 Any new lesion (%),58.0,59.6,Gafita 2022; Djaileb 2026
 New lesions 1 | any (%),8.9,7.9,Telli 2026
 New lesions 2-3 | any (%),20.0,22.6,Telli 2026

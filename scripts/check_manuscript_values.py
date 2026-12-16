@@ -186,7 +186,7 @@ check(MS, "2.2.3", "Calibration targets: PSA decline >=50%, PSA rise >=25% (%), 
                                       calv("Spearman PSA vs PSMA-TV change", "target")])
 check(MS, "2.2.3", "PSA progression: relative rise (%) and absolute rise (ng/mL)", "25% and at least 2 ng/mL",
       [100 * P["psa_rise_rel"], P["psa_rise_abs"]])
-check(MS, "2.2.4", "Calibration targets: new lesions by PSMA-TV category (%)", "(31%) ... (59%) ... (89%)",
+check(MS, "2.2.4", "Calibration targets: new lesions by PSMA-TV category (%)", "(28%) ... (61%) ... (87%)",
       [calv(f"New lesions | {c} (%)", "target") for c in ("decrease >=30%", "stable", "increase >=20%")])
 check(MS, "2.2.4", "Calibration targets: 1, 2-3, 4-5, >=6 new lesions among patients with any (%)",
       "9%, 20%, 18% and 53%", [calv(f"New lesions {c} | any (%)", "target") for c in ("1", "2-3", "4-5", ">=6")])
@@ -404,7 +404,7 @@ check(SU, "Section V", "Targets: PSA decline >=50%, rise >=25% (%), Spearman cor
 check(SU, "Section V", "PSA progression: rise of at least 25% and at least 2 ng/mL", "25% ... 2 ng/mL",
       [100 * P["psa_rise_rel"], P["psa_rise_abs"]])
 check(SU, "Section VI", "New-lesion logistic intercept b0 and slope b1", "0.658 ... 1.947", [P["nl_a"], P["nl_b"]])
-check(SU, "Section VI", "Targets: new lesions by PSMA-TV category (%)", "(31%) ... (59%) ... (89%)",
+check(SU, "Section VI", "Targets: new lesions by PSMA-TV category (%)", "(28%) ... (61%) ... (87%)",
       [calv(f"New lesions | {c} (%)", "target") for c in ("decrease >=30%", "stable", "increase >=20%")])
 check(SU, "Section VI", "New-lesion count mu_N, sigma_N, upper limit", "1.737 ... 1.230 ... 50",
       [P["nlc_mu"], P["nlc_sd"], P["nlc_cap"]])
@@ -455,7 +455,7 @@ check(SU, S1, "Response ln R: N(mean, SD^2); achieved and target quartiles of PS
       [P["lnR_mean"], P["lnR_sd"], *[calv(x) for x in q], *[calv(x, "target") for x in q]])
 q = ["PSMA-TV decrease >=30% (%)", "PSMA-TV stable (%)", "PSMA-TV increase >=20% (%)"]
 check(SU, S1, "PSMA-TV decrease >=30%, stable, increase >=20%: achieved (target), %",
-      "31.2% (41.9%) ... 32.0% (21.8%) ... 36.8% (36.3%)",
+      "31.2% (37.1%) ... 32.0% (26.6%) ... 36.8% (36.3%)",
       [x for qq in q for x in (calv(qq), calv(qq, "target"))])
 check(SU, S1, "Sensitivity range of ln R: mean +/-, SD +/- %", "Mean ±0.25; SD ±25%",
       [(ranges.loc["lnR_mean", "high"] - ranges.loc["lnR_mean", "low"]) / 2,
@@ -465,7 +465,7 @@ check(SU, S1, "Lesion-level heterogeneity sigma_L; range", "0.50 ... 0.3-0.8",
 check(SU, S1, "Detection threshold (mL)", "0.5 mL", P["detect_ml"])
 q = ["New lesions | decrease >=30% (%)", "New lesions | stable (%)", "New lesions | increase >=20% (%)"]
 check(SU, S1, "P(any new lesion): b0, b1; achieved by category (target); overall (target), %",
-      "b₀ = 0.658, b₁ = 1.947 ... 28.7%, 61.0% and 84.7% ... (target 31%, 59%, 89%); 59.6% overall (58%)",
+      "b₀ = 0.658, b₁ = 1.947 ... 28.7%, 61.0% and 84.7% ... (target 28%, 61%, 87%); 59.6% overall (58%)",
       [P["nl_a"], P["nl_b"], *[calv(x) for x in q], *[calv(x, "target") for x in q],
        calv("Any new lesion (%)"), calv("Any new lesion (%)", "target")])
 check(SU, S1, "Sensitivity range: b0 +/-, b1 +/- %", "b₀ ±0.5; b₁ ±50%",

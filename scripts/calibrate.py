@@ -24,8 +24,11 @@ print("new-lesion count: mu = %.3f, sd = %.3f" % tuple(r.x))
 
 # 2. Response of existing disease and probability of new lesions, RECIP 1.0
 #    development cohort (Gafita et al. 2022): PSMA-TV change quartiles, share with
-#    >=20% increase, and new lesions by volume category.
-T_q = np.array([-0.398, -0.022, 0.462]); T_nl = np.array([0.31, 0.59, 0.89]); T_all = 72 / 124
+#    >=20% increase, and new lesions by volume category. The new-lesion shares use the
+#    values corrected in the erratum (J Nucl Med 2023;64:1503): 28%, 61%, 87%. The values in
+#    DEFAULT_PARAMS were fitted to the original 31%, 59%, 89% and fit the corrected ones as
+#    well (28.7%, 61.0%, 84.7%), so a new run moves them only slightly.
+T_q = np.array([-0.398, -0.022, 0.462]); T_nl = np.array([13 / 46, 20 / 33, 39 / 45]); T_all = 72 / 124
 T_pd = 45 / 124
 
 

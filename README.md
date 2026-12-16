@@ -36,7 +36,7 @@ All patients are synthetic. No patient data are used or included.
 6. PSA change is log-linear in the realized PSMA-TV change plus noise.
 
 Calibration targets come mainly from the RECIP 1.0 development cohort (Gafita et al., J Nucl Med
-2022; Djaileb et al., J Nucl Med 2026), with new-lesion counts from Telli et al. (EJNMMI 2026),
+2022, with its 2023 erratum; Djaileb et al., J Nucl Med 2026), with new-lesion counts from Telli et al. (EJNMMI 2026),
 new-lesion sites from Yadav et al. (J Nucl Med 2026) and ranges from Bailly et al. (J Nucl Med
 2026) and Hartrampf et al. (J Nucl Med 2024). See [docs/PARAMETERS.md](docs/PARAMETERS.md).
 
